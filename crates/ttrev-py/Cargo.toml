@@ -1,0 +1,20 @@
+[package]
+name = "ttrev-py"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "PyO3 bindings exposing ttrev-core as ttrev._native"
+
+[lib]
+name = "_native"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+base64.workspace = true
+hex.workspace = true
+pyo3 = { version = "0.23", features = ["abi3-py310"] }
+rand.workspace = true
+serde_json.workspace = true
+ttrev-core = { path = "../ttrev-core" }
+url.workspace = true

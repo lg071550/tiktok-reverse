@@ -1,0 +1,26 @@
+id = "android-48.1.3"
+app_id = "1233"
+package = "com.zhiliaoapp.musically"
+app_version = "48.1.3"
+version_code = "2024801030"
+sdk_version = "v05.03.04-ov-android"
+sdk_version_code = 84083744
+license_id = 2142840551
+ttnet_version = "093e42e6 2026-09-28"
+quic_version = "ff43781e 2026-09-28"
+
+sign_key_hex = "c02f250f86cc4f198d5706398d292a8b74169aba61affe7cba02e4a3b5198163"
+aes_key_hex = "8252970d959b06db102e17d85c0ec1af"
+aes_iv_hex = "4d207ea37a419f7d622f81c6a2f53594"
+envelope_prefix_hex = "ecc5582d37011c0718"
+envelope_suffix_hex = "0d0d0d0d0d0d0d0d0d0d0d0d0d"
+gorgon_prefix_hex = "8404a0970000"
+gorgon_mask_hex = "a7fdd6a3a4a7b6afbbc5fda4d76ea4f0dbf5f2f0"
+
+[schema]
+magic = 538970409
+version = 2
+emit_device_id_tag = true
+nonce_mid_mask = 110
+nonce_tail_mask = 132
+device_meta_defaults = [4, 268533760, 12582912]

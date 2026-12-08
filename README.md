@@ -1,4 +1,4 @@
-# ttrev
+# Tiktok Reverse
 
 TikTok Android `48.1.3+` private mobile API client and native MetaSec request signer (`X-Argus`, `X-Gorgon`, `X-Ladon`, `X-Khronos`, TicketGuard P-256) written in Rust (`ttrev-core`) with PyO3 Python bindings (`ttrev._native`), a CLI (`ttrev-cli`), and a FastAPI HTTP server.
 
